@@ -95,7 +95,7 @@ public abstract class EntityCharacter : MonoBehaviour
         transform.position : secondTargetWall.position;
     }
 
-    protected virtual void HandleFlip(float directionX)
+    public virtual void HandleFlip(float directionX)
     {
         if (Math.Sign(directionX) != lookDirection && Math.Sign(directionX) != 0)
         {

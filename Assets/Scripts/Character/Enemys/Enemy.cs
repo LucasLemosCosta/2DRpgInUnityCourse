@@ -25,6 +25,10 @@ public class Enemy : EntityCharacter
     public float battleDuration = 5;
     public Vector2 impactAttack;
     public float impactDuration;
+
+    [Header("Refit Enemy")]
+    public float minDistancePlayer;
+    public Vector2 refitVelocity;
     
 
 

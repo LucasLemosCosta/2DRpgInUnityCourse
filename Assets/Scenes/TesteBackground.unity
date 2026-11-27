@@ -1635,7 +1635,7 @@ Transform:
   m_GameObject: {fileID: 1178097837}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 8.052408, y: 1.7492911, z: -10}
+  m_LocalPosition: {x: 8.052408, y: 1.0992911, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1665,7 +1665,7 @@ MonoBehaviour:
       Size: {x: 0.8, y: 0.8}
       Offset: {x: 0, y: 0}
   CenterOnActivate: 1
-  TargetOffset: {x: 0, y: 1.54, z: 0}
+  TargetOffset: {x: 0, y: 0.89, z: 0}
   Damping: {x: 1, y: 1, z: 1}
   Lookahead:
     Enabled: 0
@@ -1697,7 +1697,7 @@ MonoBehaviour:
     CustomLookAtTarget: 0
   Lens:
     FieldOfView: 34
-    OrthographicSize: 3
+    OrthographicSize: 2.61
     NearClipPlane: 0.3
     FarClipPlane: 1000
     Dutch: 0
@@ -1872,6 +1872,8 @@ MonoBehaviour:
   battleDuration: 5
   impactAttack: {x: 1, y: 0.1}
   impactDuration: 0.1
+  minDistancePlayer: 0.5
+  refitVelocity: {x: 1, y: 3}
 --- !u!1 &1498638486
 GameObject:
   m_ObjectHideFlags: 0
@@ -1995,7 +1997,7 @@ Transform:
   m_GameObject: {fileID: 1663501561}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 8.109857, y: 0.23143005, z: -10}
+  m_LocalPosition: {x: 8.078086, y: 0.62092, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2088,7 +2090,7 @@ Camera:
   far clip plane: 1000
   field of view: 34
   orthographic: 1
-  orthographic size: 3
+  orthographic size: 2.61
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
