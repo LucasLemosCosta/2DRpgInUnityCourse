@@ -17,7 +17,6 @@ public class Enemy : EntityCharacter
     [SerializeField] private LayerMask whatIsPlayer;
     [SerializeField] private Transform targetPlayerCheck;
     public float detectionDistance = 5f;
-    private Vector3 detectionPosition;
 
     [Header("Battle details")]
     public float attackDistance = 2;
@@ -26,16 +25,11 @@ public class Enemy : EntityCharacter
     public Vector2 impactAttack;
     public float impactDuration;
 
+
     [Header("Refit Enemy")]
     public float minDistancePlayer;
     public Vector2 refitVelocity;
     
-
-
-
-
-
-
 
     public override void Start()
     {
@@ -45,7 +39,7 @@ public class Enemy : EntityCharacter
 
     public RaycastHit2D PlayerDetected()
     {
-        RaycastHit2D hit = Physics2D.Raycast(detectionPosition, Vector2.right * lookDirection, detectionDistance, whatIsPlayer | whatIsWall);
+        RaycastHit2D hit = Physics2D.Raycast(targetPlayerCheck.position, Vector2.right * lookDirection, detectionDistance, whatIsPlayer | whatIsWall);
         if (hit.collider == null || hit.collider.gameObject.layer != LayerMask.NameToLayer("Player"))
         {
             hit = default;
@@ -57,15 +51,8 @@ public class Enemy : EntityCharacter
     {
         base.OnDrawGizmos();
         Gizmos.color = Color.blue;
-        Gizmos.DrawLine(detectionPosition, detectionPosition + Vector3.right * lookDirection * detectionDistance);
+        Gizmos.DrawLine(targetPlayerCheck.position, targetPlayerCheck.position + Vector3.right * lookDirection * detectionDistance);
     }
-    public override void GetCollidersPosition()
-    {
-        base.GetCollidersPosition();
-        detectionPosition = targetPlayerCheck == null ?
-        transform.position : targetPlayerCheck.position;
-    }
-
 
 
 }
