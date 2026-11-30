@@ -1515,7 +1515,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -240998695
-  m_SortingLayer: 2
+  m_SortingLayer: 3
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -1515603127067585740, guid: 31304b2f44d64f94d8bd30dd586c6166, type: 3}
@@ -2005,10 +2005,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 1432162811}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: bd7f402998a482d5194cb18a3cdff00c, type: 3}
+  m_Script: {fileID: 11500000, guid: ed6649fe87b1c104b994d7e1bcad7257, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Entity_Health
-  maxHealth: 100
+  m_EditorClassIdentifier: Assembly-CSharp::Enemy_Heath
+  maxHealth: 15
 --- !u!1 &1498638486
 GameObject:
   m_ObjectHideFlags: 0
@@ -2756,7 +2756,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -240998695
-  m_SortingLayer: 2
+  m_SortingLayer: 3
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 1459458051413904079, guid: c765768b4df08aa4c8bd9cb69045e3b9, type: 3}
@@ -3012,7 +3012,7 @@ TilemapRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1916272379
-  m_SortingLayer: 3
+  m_SortingLayer: 2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}

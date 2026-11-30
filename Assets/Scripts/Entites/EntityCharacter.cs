@@ -7,7 +7,7 @@ public abstract class EntityCharacter : MonoBehaviour
 
     public Rigidbody2D Rb { get; protected set; }
     public Animator Anim { get; protected set; }
-    protected StateMachine StateMachine;
+    public StateMachine StateMachine {get;protected set;}
 
 
     [Header("Attributes")]

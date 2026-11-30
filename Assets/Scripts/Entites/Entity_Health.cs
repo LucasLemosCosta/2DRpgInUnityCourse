@@ -8,8 +8,9 @@ public class Entity_Health : MonoBehaviour,IDamage
     [Header("Status")]
     [SerializeField] private float maxHealth;
     private float currentHealth;
+    private bool isDead = false;
 
-    private void Awake()
+    virtual protected void Awake()
     {
         currentHealth = maxHealth;
     }
@@ -17,7 +18,18 @@ public class Entity_Health : MonoBehaviour,IDamage
     public void TakeDamage(float damage)
     {
         currentHealth -= damage;
+        if(currentHealth <= 0f)
+        {
+            OnDead();
+        }
         Debug.Log("Current Health: " + currentHealth);
+    }
+
+
+    virtual protected void OnDead()
+    {
+        if(isDead) return;
+        isDead = true;
     }
 
 }

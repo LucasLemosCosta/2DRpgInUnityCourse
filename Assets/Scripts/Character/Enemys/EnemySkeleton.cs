@@ -10,7 +10,7 @@ public class EnemySkeleton : Enemy
         walkState = new BaseEnemy_WalkState(this,StateMachine,"Walk");
         attackState = new BaseEnemy_AttackState(this,StateMachine,"Attack");
         battleState = new BaseEnemy_BattleState(this,StateMachine,"Battle");
-
+        deadState = new BaseEnemy_DeadState(this,StateMachine,"");
     }
 
 
